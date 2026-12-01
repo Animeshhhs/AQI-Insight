@@ -1,6 +1,7 @@
 # AQI Insight — Streamlit frontend
 
 This frontend loads the **original trained Task A and Task B models** saved by your notebook. It does not retrain either model.
+ **[Live Demo](https://aqi-insight-ani.streamlit.app/)**: https://aqi-insight-ani.streamlit.app/
 
 ## Files to put in this folder
 
